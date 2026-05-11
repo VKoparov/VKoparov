@@ -1,20 +1,42 @@
-- 👋 Hi, I’m @VKoparov responsible and committed software developer 😶‍🌫️
-- 👀 I’m interested in almost everything. Some of these things are:
-              Codding -> { Writing from complex corporate apps to creating small fun games and apps in my free time } ,
-              Learning -> { I am up for everything that is new, from new books and movies to techmologies and just news in general } ,
-              Outdoor -> { I excersice and travel often, ofcourse before the C...-19 you know.... } ,
-              Indoor -> { Exceptional talents in cooking and being lazy 🍝 }
-- 🌱 I’m currently working 🔝 secret project 😎
-- 🧠I'm currently learning Angular Ionic, Kotlin and just improving existing skills
-- 💞️ I’m looking to work/collaborate more on my personal projects
-- 📫 How to reach me: 
-             Email -> { valentinkoparov.dev@gmail.com },
-             Social -> { 
-                 Twitter: https://twitter.com/VKoparov, 
-                 Facebook: https://www.facebook.com/valentin.koparov 
-             }
+# 👋 Hey, I’m Valentin
 
-<!---
-VKoparov/VKoparov is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Backend / Full-Stack Engineer focused on building scalable enterprise systems, distributed architectures, and modern digital products.
+
+Most of my professional work lives in the world of enterprise software — banking platforms, transport systems, subscription services, integrations, distributed microservices, and the kind of backend infrastructure that quietly keeps things running while nobody notices… until it breaks.
+
+Outside of corporate environments, I enjoy building side projects, experimenting with new technologies, creating small games and tools, and occasionally disappearing into infrastructure rabbit holes that start with “this should take 10 minutes”.
+
+## ⚙️ What I Work With
+- Java & Spring Boot
+- Angular & TypeScript
+- Microservices & Distributed Systems
+- Kafka, Docker & CI/CD
+- Enterprise Integrations
+- REST APIs & Backend Architectures
+
+## 🧠 Currently Exploring
+- Kotlin
+- Infrastructure & platform engineering
+- System design & scalable architectures
+- Mobile development with Ionic
+
+## 🚀 Things I Enjoy Building
+- Enterprise platforms
+- Backend systems
+- Developer tools
+- Creative side projects
+- Experimental apps & games
+- Infrastructure-related tooling
+
+## 🌍 A Bit Outside Tech
+When I’m not coding, I’m probably:
+- traveling
+- cooking something questionable but ambitious 🍝
+- listening to music too loudly
+- overengineering personal projects
+- or planning the next random idea that escalated way too quickly
+
+## 📫 Reach Me
+- 🌐 Portfolio: https://www.valentinkoparov.dev/
+- 💼 LinkedIn: https://www.linkedin.com/in/valentin-koparov-6875b11b9
+- 📧 Email: valentinkoparov.dev@gmail.com
